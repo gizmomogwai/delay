@@ -1,0 +1,18 @@
+name "delay"
+targetType "library"
+sourcePaths "source"
+sourceFiles "source/delay/native.c"
+stringImportPaths "fonts"
+targetPath "out/lib/delay"
+targetName "delay"
+
+version "0.0.1"
+authors "gizmomogwai"
+copyright "Copyright (c) 2024 gizmomogwai"
+license "zlib"
+toolchainRequirements ldc=">=1.42.0" dmd="no" gdc="no"
+
+// A D rewrite of Clay, a 2D UI layout library from clay.h v0.14.
+// Ported from https://github.com/nicbarker/clay upstream commit e6cc36941ab2af5d81107617039d6f527a1c660b
+
+libs "raylib"

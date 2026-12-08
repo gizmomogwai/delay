@@ -1,0 +1,4 @@
+/out/
+.dub/
+.direnv/
+.dub-cache/
